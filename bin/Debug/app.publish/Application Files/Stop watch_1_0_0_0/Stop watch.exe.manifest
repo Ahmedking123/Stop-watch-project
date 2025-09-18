@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Stop watch.exe" version="1.0.0.0" publicKeyToken="0b8766f5733cad61" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Stop watch" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Stop watch.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Stop watch.exe" size="16824">
+      <assemblyIdentity name="Stop watch" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>RIsUnGf30j7WuXcPLsqz5wM9BVnE0Qb15Fi559cMX0o=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Stop watch.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=THE_GEAR\ahmed" issuerKeyHash="6e070908edacffa6e1ae458148a23080394f0415" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>uVw/L73UQFAvwQzV7qGEBB2eRTNvjTSpHV38gdlKtfQ=</DigestValue></Reference></SignedInfo><SignatureValue>mQG16m2qIA1+7IxzOidre6M/oR0h+NRODHi8c9fkRQIpa34DprV6VcDSbVqQxnXaClUD844thub4Rk3ym1hZo/eQI18nAJc+evVZcSiT46VEai5K2kzQc+09Po9b10DOKNAb7tlL9lg7TAsYGrjXBp+OPM/10gIflGsHVxVju1s=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>3wOeL0GU2tFNpwwJshmkk7CllyGygiHJT+VE+dHtTMnnFXI4npgnCTjxFO8iQv87y56gJGTqKrb4/BOc5yPjElClZwVEfyvsToWsd2qQy5XJuOnopEoAIxR4S4f2/9b3D03M/tPLD89hVqLKvXxNqJtSzMBFxftfGQjCc8N2SNk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="f4b54ad981fc5d1da9348d6f33459e1d0484a1eed50cc12f5040d4bd2f3f5cb9" Description="" Url=""><as:assemblyIdentity name="Stop watch.exe" version="1.0.0.0" publicKeyToken="0b8766f5733cad61" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=THE_GEAR\ahmed</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>1WbWYZ5XwBg8Znvjno8IqOQxL+e/T/h6eZ8n4H0GbR8=</DigestValue></Reference></SignedInfo><SignatureValue>zdyVmD2e9ecI+TwHO36ZvwcIkIau8/cenl1Pv3YwAGRD6H3Q+SNWkIxMiVMOc6s72f4/oz1tYT4wW8homGpcSg5qFjFnAyA+nqNa2dHHgA7jhEQwn0jZK5zoSGw0A8G0gvF4Tsz8e4OgjJ/u4cQo8Ri3w4evW4NSk74Fp9eIw88=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>3wOeL0GU2tFNpwwJshmkk7CllyGygiHJT+VE+dHtTMnnFXI4npgnCTjxFO8iQv87y56gJGTqKrb4/BOc5yPjElClZwVEfyvsToWsd2qQy5XJuOnopEoAIxR4S4f2/9b3D03M/tPLD89hVqLKvXxNqJtSzMBFxftfGQjCc8N2SNk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB0TCCATqgAwIBAgIQb4phLFa9NZlLq0eEaTZCzjANBgkqhkiG9w0BAQsFADAnMSUwIwYDVQQDHhwAVABIAEUAXwBHAEUAQQBSAFwAYQBoAG0AZQBkMB4XDTI1MDkwODIwMjMzNVoXDTI2MDkwOTAyMjMzNVowJzElMCMGA1UEAx4cAFQASABFAF8ARwBFAEEAUgBcAGEAaABtAGUAZDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA3wOeL0GU2tFNpwwJshmkk7CllyGygiHJT+VE+dHtTMnnFXI4npgnCTjxFO8iQv87y56gJGTqKrb4/BOc5yPjElClZwVEfyvsToWsd2qQy5XJuOnopEoAIxR4S4f2/9b3D03M/tPLD89hVqLKvXxNqJtSzMBFxftfGQjCc8N2SNkCAwEAATANBgkqhkiG9w0BAQsFAAOBgQCLJnAnonBq/5S27OTRFh1Wy8HfcY3NUqHI3bl/npAIgO8IcOPJdaqpHhZrLAK0AR3C3njamxrZiYtMk1EAlIlHgFM03MVL60qQP12DZtPWLJ5O/89bYfl2KBwIflWHAAvSPzlbq+jqLroNYEw2uE4Tph8Rhanj8A+iVa8wjRrWgw==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

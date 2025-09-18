@@ -1,0 +1,20 @@
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\bin\Debug\Stop watch.exe.config
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\bin\Debug\Stop watch.exe
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\bin\Debug\Stop watch.pdb
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop wath.csproj.AssemblyReference.cache
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\MainWindow.g.cs
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\App.g.cs
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch_MarkupCompile.cache
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch_MarkupCompile.lref
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\MainWindow.baml
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch.g.resources
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop_watch.Properties.Resources.resources
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop wath.csproj.GenerateResource.cache
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop wath.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch.exe
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch.pdb
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\App.baml
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\bin\Debug\Stop watch.exe.manifest
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\bin\Debug\Stop watch.application
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch.exe.manifest
+C:\Users\ahmed\source\repos\Stop wath\Stop wath\obj\Debug\Stop watch.application
